@@ -16,31 +16,16 @@ This can be played between the player at 2, 3, or 4.
 
 ## Rules
 
-In the beginning, cards are distributed with 4 by 4. Each player supposed to get 4 cards and there should be 4 cards on the table too.
+At the beginning of the game, each player is dealt four cards, and four cards are placed on the table. Players take turns making moves clockwise.
 
-Players make a move clockwise. 
+A player can take cards from the table when the sum of their values is 11. 
 
-You can take the cards when sum of the values is 11. For example: when there are 4 and 6 on the table possibly player can take the cards if the one has 7 (4 + 7 = 11) or 5 (6 + 5 = 11) or Ace (4 + 6 + 1 = 11).
+For example, if there are a 4 and a 6 on the table, a player can take them if they have a 7 (4 + 7 = 11), a 5 (6 + 5 = 11), or an Ace (4 + 6 + 1 = 11). Queens can only take Queens, and Kings can only take Kings. However, Jacks are universal cards that can take any card on the table except for Queens and Kings. If there are an even number of Queens or Kings on the table, Jacks can take them too. For example, if there are a King, a Queen, a 2, and a 4 on the table, a player can take only the 2 and the 4 with a Jack. However, if there were one more Queen on the table, the Jack could take both Queens as well. Jacks can also take other Jacks.
 
-Queen can take only Queen and King take only King.
+If the table is empty and a player places a Jack card, it must stay on the table since there are no cards to take. The same applies when there is a Queen or King on the table with an odd number - the Jack cannot take any cards, so it stays on the table. If there is no combination available to take cards, the player's card must stay on the table.
 
-Jack is a universal card it can take all other cards on the table except Queen and King.
+Players can make only one move at a time. In the end, there might be cards remaining on the table, which can be claimed by the player who made the last combination.
 
-When there are even amount of Queens or Kings - then Jack can take them too. 
-
-For example: 
-
-Table cards are King, Queen, 2, and 4. The player can take only 2 and 4 with jack but if there was one more Queen on the table it could take both Queens as well. 
-
-Jack can take another Jack.
-
-When the table is empty and the player places card-Jack it has to stay on the table since there are no possibilities to take. The same applies when there is Queen or King on the table with an odd amount the jack cannot take any so it will stay on the table.
-
-When there is no combination to take your card will stay on the table.
-
-Players can make only one move at a time.
-
-In the end, cards might stay on the table which can be claimed by who had the last combination. 
 
 ## Scoring
 
